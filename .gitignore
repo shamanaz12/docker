@@ -35,4 +35,9 @@ temp/
 
 # Build outputs
 dist/
-build/"nul" 
+build/"nul"
+
+# Archive files
+*.tar.gz
+*.zip
+*.rar 
