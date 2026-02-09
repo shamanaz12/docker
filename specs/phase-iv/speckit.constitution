@@ -1,0 +1,26 @@
+# Containerization Constitution (Phase IV)
+
+## Docker Rules
+- Always use multi-stage builds for production
+- Minimize image size (use alpine/slim bases)
+- Use UV package manager for Python
+- Use npm ci --only=production for Node.js
+- Never run as root user (use non-root)
+
+## Kubernetes Rules
+- Always add resource limits (CPU, Memory)
+- Add liveness/readiness probes
+- Use ConfigMaps for environment variables
+- Store secrets in Kubernetes Secrets, not in code
+
+## AI Tools Rules
+- Use Gordon AI for Docker optimization
+- Use kubectl-ai for Kubernetes YAML generation
+- Use Kagent for cluster analysis
+- Document all AI commands used
+
+## Project Structure
+- Backend: FastAPI + Python 3.11
+- Frontend: Next.js + Node.js 18
+- Database: Neon PostgreSQL (external)
+- AI: OpenAI Agents SDK + MCP server

@@ -1,0 +1,16 @@
+Thank you for installing {{ .Chart.Name }}.
+
+Your release is named {{ .Release.Name }}.
+
+To learn more about the release, try:
+
+  $ helm status {{ .Release.Name }}
+  $ helm get all {{ .Release.Name }}
+
+The todo application is now running. You can access the frontend by running:
+
+  minikube service {{ .Release.Name }}-frontend
+
+Or check the status of your deployed services:
+
+  kubectl get svc,pods

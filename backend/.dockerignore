@@ -1,0 +1,15 @@
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.db
+*.db-journal
+.git
+.gitignore
+*.md
+.env
+.venv
+venv/
+ENV/
+env/
