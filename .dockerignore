@@ -1,0 +1,15 @@
+.git
+.gitignore
+*.md
+node_modules
+__pycache__
+*.pyc
+*.db
+.env
+.venv
+venv/
+.next
+dist/
+build/
+.DS_Store
+*.log
